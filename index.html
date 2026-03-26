@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="ms"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kelas Coding AI - Kuasai Pembinaan Website Premium</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-high": "#1f2b34",
+              "inverse-surface": "#d7e4f0",
+              "tertiary-fixed": "#ffe16d",
+              "surface-container-lowest": "#031018",
+              "on-background": "#d7e4f0",
+              "surface-dim": "#08151d",
+              "tertiary": "#e9c400",
+              "surface-container": "#14212a",
+              "surface": "#08151d",
+              "primary-fixed": "#66ff8e",
+              "on-primary-fixed-variant": "#005322",
+              "on-primary-container": "#003111",
+              "secondary-fixed": "#d8e2ff",
+              "surface-tint": "#3de273",
+              "on-secondary-fixed-variant": "#004493",
+              "surface-container-low": "#101d25",
+              "on-error-container": "#ffdad6",
+              "on-secondary-container": "#00285b",
+              "on-error": "#690005",
+              "inverse-primary": "#006d2f",
+              "on-tertiary-container": "#4c3f00",
+              "on-tertiary": "#3a3000",
+              "surface-bright": "#2e3b44",
+              "on-primary": "#003915",
+              "on-surface": "#d7e4f0",
+              "primary-fixed-dim": "#3de273",
+              "on-surface-variant": "#c1c6d7",
+              "on-tertiary-fixed-variant": "#544600",
+              "secondary-container": "#4a8eff",
+              "secondary": "#adc7ff",
+              "on-secondary-fixed": "#001a41",
+              "surface-container-highest": "#2a363f",
+              "error": "#ffb4ab",
+              "secondary-fixed-dim": "#adc7ff",
+              "tertiary-container": "#c9a900",
+              "error-container": "#93000a",
+              "outline": "#8b90a0",
+              "tertiary-fixed-dim": "#e9c400",
+              "inverse-on-surface": "#25323b",
+              "outline-variant": "#414754",
+              "on-secondary": "#002e68",
+              "surface-variant": "#2a363f",
+              "primary-container": "#00a74c",
+              "on-primary-fixed": "#002109",
+              "on-tertiary-fixed": "#221b00",
+              "background": "#08151d",
+              "primary": "#3de273"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-card {
+        background: rgba(31, 43, 52, 0.6);
+        backdrop-filter: blur(12px);
+      }
+      .glow-primary {
+        box-shadow: 0 0 20px rgba(86, 151, 108, 0.15);
+      }
+      .glow-tertiary {
+        box-shadow: 0 0 40px rgba(233, 196, 0, 0.1);
+      }
+      @keyframes pulse-soft {
+        0%, 100% { transform: scale(1); opacity: 1; }
+        50% { transform: scale(1.02); opacity: 0.95; }
+      }
+      .animate-pulse-soft {
+        animation: pulse-soft 3s infinite ease-in-out;
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 selection:text-primary">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#08151d]/80 backdrop-blur-xl shadow-2xl shadow-[#3de273]/5">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4">
+<div class="text-2xl font-black text-[#3de273] tracking-tighter font-headline">
+                Kelas Coding AI
+            </div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#3de273] border-b-2 border-[#3de273] pb-1 font-headline font-bold tracking-tight" href="#hero">Hero</a>
+<a class="text-[#d7e4f0] hover:text-[#3de273] transition-colors font-headline font-bold tracking-tight" href="#roadmap">Roadmap</a>
+<a class="text-[#d7e4f0] hover:text-[#3de273] transition-colors font-headline font-bold tracking-tight" href="#testimonials">Testimonials</a>
+<a class="text-[#d7e4f0] hover:text-[#3de273] transition-colors font-headline font-bold tracking-tight" href="#pricing">Pricing</a>
+<button class="bg-primary text-on-primary-container px-6 py-2 rounded-md font-bold hover:scale-105 transition-transform duration-300 active:opacity-80 active:scale-95">
+                    Daftar Sekarang
+                </button>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<div class="bg-gradient-to-r from-transparent via-[#adc7ff]/10 to-transparent h-[1px] w-full absolute bottom-0"></div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-32 pb-20 px-6 overflow-hidden" id="hero">
+<div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full pointer-events-none">
+<div class="absolute top-20 left-1/4 w-96 h-96 bg-primary/5 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-20 right-1/4 w-96 h-96 bg-secondary/5 rounded-full blur-[120px]"></div>
+</div>
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-bold mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+                    Jaminan Sampai Boleh
+                </div>
+<h1 class="font-headline text-5xl md:text-7xl font-bold text-on-surface leading-[1.1] tracking-tight mb-6">
+                    Kuasai <span class="text-primary">Coding AI</span> &amp; Bina Website Pertama Anda dalam <span class="text-secondary">4 Sesi Zoom</span> – Sampai Bisa!
+                </h1>
+<p class="text-on-surface-variant text-lg md:text-xl mb-10 max-w-xl leading-relaxed">
+                    Bimbingan 'Live' terus ke skrin anda. Selesaikan ralat (error) on-the-spot. Terhad kepada 20 peserta sahaja untuk kualiti bimbingan terbaik.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="inline-flex items-center justify-center gap-3 bg-[#25D366] text-on-primary font-extrabold text-lg px-8 py-5 rounded-md shadow-lg shadow-[#25D366]/20 hover:scale-105 transition-transform animate-pulse-soft" href="https://wa.me/60123456789">
+<span class="material-symbols-outlined">chat</span>
+                        Tempah Slot via WhatsApp (RM800)
+                    </a>
+</div>
+</div>
+<div class="relative z-10">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant/30 glass-card p-4">
+<div class="flex items-center gap-2 mb-4 border-b border-outline-variant/20 pb-3">
+<div class="w-3 h-3 rounded-full bg-red-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500/50"></div>
+<div class="w-3 h-3 rounded-full bg-green-500/50"></div>
+<div class="ml-4 px-3 py-1 rounded bg-surface-container-lowest text-xs text-on-surface-variant font-mono">zoom_meeting_room.exe</div>
+</div>
+<div class="grid grid-cols-12 gap-4 h-[400px]">
+<div class="col-span-8 bg-surface-container-lowest rounded-lg p-4 font-mono text-sm text-secondary/80 overflow-hidden">
+<div class="flex gap-4">
+<span class="text-outline-variant">01</span>
+<span class="text-primary">async function</span> <span class="text-tertiary">createWebsite</span>() {
+                            </div>
+<div class="flex gap-4">
+<span class="text-outline-variant">02</span>
+                                  <span class="text-primary">const</span> ai = <span class="text-primary">new</span> <span class="text-tertiary">AICodingAssistant</span>();
+                            </div>
+<div class="flex gap-4">
+<span class="text-outline-variant">03</span>
+                                  <span class="text-primary">await</span> ai.<span class="text-tertiary">generateLayout</span>({
+                            </div>
+<div class="flex gap-4">
+<span class="text-outline-variant">04</span>
+                                    style: <span class="text-secondary">'Premium Tech-Noir'</span>,
+                            </div>
+<div class="flex gap-4">
+<span class="text-outline-variant">05</span>
+                                    ux: <span class="text-secondary">'Elite Experience'</span>
+</div>
+<div class="flex gap-4">
+<span class="text-outline-variant">06</span>
+                                  });
+                            </div>
+<div class="flex gap-4">
+<span class="text-outline-variant">07</span>
+                                }
+                            </div>
+<div class="mt-8 p-4 bg-primary/10 border-l-4 border-primary rounded text-xs text-primary">
+                                // AI Debugger: System Online
+                                <br/>&gt; Website construction 85% complete...
+                            </div>
+</div>
+<div class="col-span-4 flex flex-col gap-4">
+<div class="h-1/2 rounded-lg overflow-hidden relative group">
+<img class="w-full h-full object-cover" data-alt="professional tech mentor presenting coding concepts on a large high-definition screen in a modern dark studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVF0giA_Iwf15wyodnvXWxHRQqDcJ-3ozbGxrQ6ym_ykpMtTlNIFeNw_b4DBu1qggT8BKeoP8zIq8ERW86m9RbcYfRPIY6wpve6p-gelFRMKTpvRIqGOAtAkf1euYTB9donI2tZpqrnF0C8WOsf4mgC0P1nnCs1TpUoUfJbWLeEMW2aRtEXcw2rtEU7AUm--NJs8GTXKGqJ4mzfAk1Tw2emhysFINQBqr7AO1gh0ZEtBAqS8WKB2LcwJqJxo2vDK-wh6dY9uUI7DI"/>
+<div class="absolute bottom-2 left-2 bg-surface-container/80 backdrop-blur px-2 py-1 rounded text-[10px] text-on-surface">Mentor (Live)</div>
+</div>
+<div class="h-1/2 rounded-lg overflow-hidden relative border-2 border-primary/40">
+<img class="w-full h-full object-cover" data-alt="close up profile of a focused asian student learning to code with blue light reflecting on glasses" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCssDW_2NqhHMnAgCk4QoWjl1_2a-i-rqU7hhpsEH8rC0vo2ZmUNnQHp05d0QeBcBUk_erfQcoOVao94qD9m3cF-AhFKlO4pGPvBEOAqubLh-qmVsCumLM7rBIbofe8f25mpCqT47yXMBZPGIYLpUoomGhAGAoYu97wCifnTVNY5P6HlKLXWog-eJmZGX5N2TsHJBpWV_SZxIJhX63IGuGhVeIeTjqiGakYb7v98b39UjsZheeqGzQMcSVobNEZQzXouQJhOvW22Vw"/>
+<div class="absolute bottom-2 left-2 bg-primary/80 px-2 py-1 rounded text-[10px] text-on-primary">Anda (Active)</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Badge -->
+<div class="absolute -bottom-6 -right-6 glass-card p-6 rounded-xl border border-tertiary/20 shadow-xl glow-tertiary hidden md:block">
+<div class="flex items-center gap-4">
+<div class="p-3 bg-tertiary/10 rounded-lg text-tertiary">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+</div>
+<div>
+<div class="text-xs font-bold text-tertiary uppercase tracking-widest">Enrollment Status</div>
+<div class="text-on-surface font-bold">Tinggal 4 Slot Sahaja!</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The Dollar Section -->
+<section class="py-24 px-6 relative bg-surface-container-low">
+<div class="max-w-7xl mx-auto">
+<div class="mb-16 text-center">
+<h2 class="font-headline text-3xl md:text-5xl font-bold mb-4">Mengapa <span class="text-tertiary">Coding + AI</span> Adalah Pelaburan Terbaik?</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">AI bukan menggantikan coder, tetapi memperkasakan mereka yang tahu cara menggunakannya.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<!-- Card 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-high p-10 transition-all hover:translate-y-[-8px]">
+<div class="absolute top-0 right-0 p-8 text-tertiary opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl">payments</span>
+</div>
+<div class="relative z-10">
+<div class="w-16 h-16 bg-tertiary/10 rounded-lg flex items-center justify-center text-tertiary mb-8">
+<span class="material-symbols-outlined text-4xl">trending_up</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4">Buka Pintu ke Kontrak USD</h3>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-6">
+                            Pasaran global menanti. Dengan skill membina website premium menggunakan AI, anda layak untuk membida projek bernilai <span class="text-tertiary font-bold">USD 10k hingga USD 50k</span> setahun sebagai freelancer antarabangsa.
+                        </p>
+<div class="flex items-center gap-2 text-tertiary font-bold">
+<span class="material-symbols-outlined">auto_graph</span>
+                            Potensi ROI Tinggi
+                        </div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-high p-10 transition-all hover:translate-y-[-8px]">
+<div class="absolute top-0 right-0 p-8 text-primary opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl">bolt</span>
+</div>
+<div class="relative z-10">
+<div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-8">
+<span class="material-symbols-outlined text-4xl">psychology</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4">Efisiensi AI (10x Produktiviti)</h3>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-6">
+                            Lupakan cara lama yang mengambil masa berbulan-bulan. Belajar cara "Prompt Engineering" untuk coding yang membolehkan anda menyiapkan website dalam <span class="text-primary font-bold">jam, bukan minggu</span>.
+                        </p>
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="material-symbols-outlined">speed</span>
+                            Kerja Pantas, Hasil Berkualiti
+                        </div>
+</div>
+</div>
+</div>
+<!-- Visualization Element -->
+<div class="mt-12 flex justify-center">
+<div class="flex flex-wrap gap-4 justify-center">
+<div class="px-6 py-3 rounded-lg bg-surface-container-lowest border border-outline-variant/30 flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant">Global Market Access</span>
+</div>
+<div class="px-6 py-3 rounded-lg bg-surface-container-lowest border border-outline-variant/30 flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant">AI-Driven Logic</span>
+</div>
+<div class="px-6 py-3 rounded-lg bg-surface-container-lowest border border-outline-variant/30 flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-secondary"></div>
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant">Premium Design Systems</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Roadmap Section -->
+<section class="py-24 px-6 max-w-7xl mx-auto" id="roadmap">
+<div class="text-center mb-16">
+<h2 class="font-headline text-3xl md:text-5xl font-bold mb-4">4 Sesi <span class="text-secondary">Transformasi Digital</span> Anda</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto">Dari sifar kepada Developer Website yang dipacu AI dalam masa singkat.</p>
+</div>
+<div class="grid gap-6">
+<!-- Sesi 1 -->
+<div class="group glass-card border-l-4 border-secondary p-8 rounded-r-xl transition-all hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-6">
+<div class="text-4xl font-headline font-black text-secondary/30">01</div>
+<div>
+<h3 class="text-2xl font-bold mb-2">Asas &amp; Alat AI</h3>
+<p class="text-on-surface-variant">Setup persekitaran coding modern dan integrasi API AI (ChatGPT/Claude) terus ke dalam VS Code anda.</p>
+</div>
+</div>
+<div class="px-4 py-2 rounded-md bg-secondary/10 text-secondary text-sm font-bold border border-secondary/20 shrink-0 self-start md:self-center">
+                        Masa: 2 Jam
+                    </div>
+</div>
+</div>
+<!-- Sesi 2 -->
+<div class="group glass-card border-l-4 border-primary p-8 rounded-r-xl transition-all hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-6">
+<div class="text-4xl font-headline font-black text-primary/30">02</div>
+<div>
+<h3 class="text-2xl font-bold mb-2">Membina Logik Website</h3>
+<p class="text-on-surface-variant">Memahami struktur HTML, CSS modern, dan bagaimana menggunakan AI untuk menulis logic Tailwind CSS yang kompleks.</p>
+</div>
+</div>
+<div class="px-4 py-2 rounded-md bg-primary/10 text-primary text-sm font-bold border border-primary/20 shrink-0 self-start md:self-center">
+                        Masa: 2 Jam
+                    </div>
+</div>
+</div>
+<!-- Sesi 3 -->
+<div class="group glass-card border-l-4 border-tertiary p-8 rounded-r-xl transition-all hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-6">
+<div class="text-4xl font-headline font-black text-tertiary/30">03</div>
+<div>
+<h3 class="text-2xl font-bold mb-2">Premium Design &amp; Debugging</h3>
+<p class="text-on-surface-variant">Seni 'Fine-tuning' design supaya nampak mahal dan teknik menyelesaikan 'bug' dalam saat itu juga dengan AI.</p>
+</div>
+</div>
+<div class="px-4 py-2 rounded-md bg-tertiary/10 text-tertiary text-sm font-bold border border-tertiary/20 shrink-0 self-start md:self-center">
+                        Masa: 2 Jam
+                    </div>
+</div>
+</div>
+<!-- Sesi 4 -->
+<div class="group glass-card border-l-4 border-inverse-surface p-8 rounded-r-xl transition-all hover:bg-surface-container-high">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-start gap-6">
+<div class="text-4xl font-headline font-black text-inverse-surface/30">04</div>
+<div>
+<h3 class="text-2xl font-bold mb-2">Launch &amp; Monetization</h3>
+<p class="text-on-surface-variant">Hosting website anda ke 'Live' server dan strategi mendapatkan klien premium (USD/MYR) yang pertama.</p>
+</div>
+</div>
+<div class="px-4 py-2 rounded-md bg-inverse-surface/10 text-inverse-surface text-sm font-bold border border-inverse-surface/20 shrink-0 self-start md:self-center">
+                        Masa: 2 Jam
+                    </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-24 bg-surface-container-lowest" id="testimonials">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16">
+<h2 class="font-headline text-3xl md:text-5xl font-bold mb-4">Kisah Kejayaan Alumni Kami</h2>
+<p class="text-on-surface-variant">Mereka yang dahulunya zero, kini bergelar 'AI-Powered Developer'.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Testimonial 1 -->
+<div class="glass-card p-8 rounded-xl relative">
+<div class="absolute -top-4 -right-4 bg-primary text-on-primary text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-tighter shadow-lg">Verified Alumni</div>
+<div class="flex items-center gap-4 mb-6">
+<img class="w-14 h-14 rounded-full object-cover ring-2 ring-primary/20" data-alt="portrait of a confident professional man in his 30s with a warm friendly smile against a blurred modern office background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-p1m1HkjPxlAd2816CcRgwmdQleR6s9CEENI7ozIknKKc7tJfhxVWH2bydLEwB77akDYdELx51jzs332MExSM75amPKA5WNPUIk2eQDSS3DyyOHIOOlAEkwtL4gYL3jE0zJYit1Cdh38cXx-hXXeTREmMJse4aS4_DWtmcIwg2Vi1_KaFtDe-e2fAhk-4SgV7YwZ2hW71-kA4av60CfVFfiWttwh0a7Fe7Qw6bIuA01bYByXavtckQUirjspEnGtEfCN7dlIohnM"/>
+<div>
+<div class="font-bold">Ahmad Fauzi</div>
+<div class="text-xs text-on-surface-variant">Freelancer</div>
+</div>
+</div>
+<p class="italic text-on-surface leading-relaxed mb-6">
+                        "Alhamdulillah, selepas 4 sesi, saya berjaya dapat projek pertama bernilai <span class="text-primary font-bold">USD 2,500</span> dari klien US. Bimbingan live memang sangat membantu!"
+                    </p>
+<div class="flex gap-1 text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="glass-card p-8 rounded-xl relative">
+<div class="absolute -top-4 -right-4 bg-primary text-on-primary text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-tighter shadow-lg">Verified Alumni</div>
+<div class="flex items-center gap-4 mb-6">
+<img class="w-14 h-14 rounded-full object-cover ring-2 ring-primary/20" data-alt="smiling young woman with modern hairstyle looking into the camera in a bright high-tech environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMMtHOHQ1e1S5EM2V9lwExu5AtHTKpTw-5rKtHBDhmSHd4FtRh01OAIF7gHUXBpIej73j9NWBhunU4wrx6HKUJdoJWj8CY-z8fp0oMjFdIPk-gQcw0dXOkD-S1DW9XhF7zhBULNus9rEpdACDQtRnpomHO7o1QwVoQRoiayWBwnKDvnRH3-sdDNcDxHixiLxt38BNIkrAoE7a4PqsjNdUsX9jocVvA0TqGf1sM7AvNsZRM-P3zgaZJTk0KrzuWokhBCOougp0rnfo"/>
+<div>
+<div class="font-bold">Sarah Lim</div>
+<div class="text-xs text-on-surface-variant">Marketing Executive</div>
+</div>
+</div>
+<p class="italic text-on-surface leading-relaxed mb-6">
+                        "Saya tak sangka coding boleh jadi semudah ini dengan bantuan AI. Sekarang saya boleh bina landing page untuk syarikat sendiri tanpa upah orang lain."
+                    </p>
+<div class="flex gap-1 text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="glass-card p-8 rounded-xl relative">
+<div class="absolute -top-4 -right-4 bg-primary text-on-primary text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-tighter shadow-lg">Verified Alumni</div>
+<div class="flex items-center gap-4 mb-6">
+<img class="w-14 h-14 rounded-full object-cover ring-2 ring-primary/20" data-alt="professional male profile photo with a neutral background and professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmF7xxbAdhEW6YXTIXArTuRSGh9bK4nSNJj9Ze-Gyu9Zci_OEVtj_8ZJfObrOWD6Cx0iXOJCHKaJvI9fJP8VqOvS3FTj4mUoLUvExh4qOTzuaw6CGB3B2xK8LO1oXq7yxMWvSoO-H4SRQn-xei_7WzMiSDvxAKOfkMFYxCOBf05gML6zQyZyT2MJWxoYH6dCAM4IYZkW0r93IUFkMmik2Xh-6HdzsQK5KdAwBRENPzvizHkQN4fpWGKfLs179xJZbQukTytYz-BWA"/>
+<div>
+<div class="font-bold">Kamarul Ariffin</div>
+<div class="text-xs text-on-surface-variant">Business Owner</div>
+</div>
+</div>
+<p class="italic text-on-surface leading-relaxed mb-6">
+                        "Terima kasih atas ilmu 'monetization' di sesi ke-4. Sangat praktikal dan terus boleh apply untuk cari side income. Highly recommended!"
+                    </p>
+<div class="flex gap-1 text-tertiary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Pricing & Jaminan Section -->
+<section class="py-24 px-6 relative overflow-hidden" id="pricing">
+<!-- Background Glow -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="max-w-4xl mx-auto relative z-10">
+<div class="glass-card rounded-2xl overflow-hidden border border-outline-variant/30 glow-primary">
+<div class="bg-primary/10 p-8 border-b border-outline-variant/30 text-center">
+<h3 class="text-primary font-bold uppercase tracking-widest text-sm mb-2">Pakej Elite All-In-One</h3>
+<div class="text-6xl font-headline font-black text-on-surface mb-2">RM800 <span class="text-xl font-normal text-on-surface-variant">Sahaja</span></div>
+<p class="text-on-surface-variant">Yuran sekali seumur hidup untuk masa depan anda.</p>
+</div>
+<div class="p-10 grid md:grid-cols-2 gap-10">
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>4 Sesi Bimbingan Zoom (Live)</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Akses Rakaman Seumur Hidup</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Full Source Code Projek</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Komuniti Discord VIP</span>
+</li>
+</ul>
+<ul class="space-y-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Sijil Digital Pencapaian</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>Premium Template Library</span>
+</li>
+<li class="flex items-center gap-3 text-tertiary font-bold">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">shield_with_heart</span>
+<span>Jaminan Sesi Ulangan PERCUMA</span>
+</li>
+</ul>
+</div>
+<div class="p-8 bg-surface-container-highest flex flex-col items-center">
+<div class="mb-8 text-center max-w-md">
+<div class="text-tertiary font-bold mb-2 flex justify-center items-center gap-2">
+<span class="material-symbols-outlined">security</span>
+                            RISK-FREE GUARANTEE
+                        </div>
+<p class="text-sm text-on-surface-variant italic">
+                            "Jaminan 'Sampai Bisa Buat Website' atau Sesi Ulangan PERCUMA jika anda masih belum yakin selepas tamat 4 sesi!"
+                        </p>
+</div>
+<a class="w-full sm:w-auto inline-flex items-center justify-center gap-4 bg-primary text-on-primary font-black text-xl px-12 py-6 rounded-md shadow-xl shadow-primary/20 hover:scale-105 transition-transform animate-pulse-soft group" href="https://wa.me/60123456789">
+<span class="material-symbols-outlined group-hover:rotate-12 transition-transform">rocket_launch</span>
+                        Daftar &amp; Mula Bina Website
+                    </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#08151d] border-t border-[#14212a] w-full py-12">
+<div class="grid grid-cols-1 md:grid-cols-4 max-w-7xl mx-auto px-6 gap-8">
+<div class="space-y-4">
+<div class="text-xl font-bold text-[#adc7ff] font-headline">Kelas Coding AI</div>
+<p class="text-[#d7e4f0]/70 text-sm font-body">
+                    Platform pendidikan premium untuk menguasai teknologi AI dalam pembangunan web moden.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">alternate_email</span>
+</a>
+</div>
+</div>
+<div class="space-y-4">
+<div class="text-on-surface font-bold text-sm uppercase tracking-widest">Pautan Pantas</div>
+<ul class="space-y-2">
+<li><a class="text-[#d7e4f0]/60 hover:text-[#adc7ff] text-sm transition-transform hover:translate-x-1 inline-block" href="#hero">Home</a></li>
+<li><a class="text-[#d7e4f0]/60 hover:text-[#adc7ff] text-sm transition-transform hover:translate-x-1 inline-block" href="#roadmap">Roadmap</a></li>
+<li><a class="text-[#d7e4f0]/60 hover:text-[#adc7ff] text-sm transition-transform hover:translate-x-1 inline-block" href="#pricing">Pricing</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<div class="text-on-surface font-bold text-sm uppercase tracking-widest">Sokongan</div>
+<ul class="space-y-2">
+<li><a class="text-[#d7e4f0]/60 hover:text-[#adc7ff] text-sm transition-transform hover:translate-x-1 inline-block" href="#">Hubungi Kami</a></li>
+<li><a class="text-[#d7e4f0]/60 hover:text-[#adc7ff] text-sm transition-transform hover:translate-x-1 inline-block" href="#">FAQ</a></li>
+<li><a class="text-[#d7e4f0]/60 hover:text-[#adc7ff] text-sm transition-transform hover:translate-x-1 inline-block" href="#">Privacy Policy</a></li>
+<li><a class="text-[#d7e4f0]/60 hover:text-[#adc7ff] text-sm transition-transform hover:translate-x-1 inline-block" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<div class="text-on-surface font-bold text-sm uppercase tracking-widest">Hubungi Kami</div>
+<p class="text-[#d7e4f0]/60 text-sm">
+                    Level 12, Tech-Tower KL Sentral,<br/>
+                    Kuala Lumpur, Malaysia.
+                </p>
+<div class="p-4 bg-surface-container rounded border border-outline-variant/20">
+<div class="text-xs text-on-surface-variant mb-1">E-mel Sokongan:</div>
+<div class="text-primary font-bold">admin@kelascodingai.com</div>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-outline-variant/10 text-center">
+<p class="text-[#d7e4f0]/70 text-sm font-body">
+                © 2024 Kelas Coding AI. All rights reserved. High-Tech EdTech Premium.
+            </p>
+</div>
+</footer>
+</body></html>
